@@ -21,7 +21,7 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-``
+```
 class Demo:
     def __init__(self):
         self.status = "Alive"
@@ -32,7 +32,7 @@ class Demo:
 
 obj = Demo()
 del obj
-``
+```
 ## 🧪 Output
 <img width="666" height="226" alt="image" src="https://github.com/user-attachments/assets/283591e7-2c22-4e1e-9495-7d545d27da6e" />
 
