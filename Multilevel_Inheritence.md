@@ -63,5 +63,6 @@ print("Location:", g.getLocation())
 ## Sample Output
 <img width="667" height="340" alt="image" src="https://github.com/user-attachments/assets/833c0772-ef69-4f03-85ca-2be3480aec5f" />
 
-##OUTPUT
+##RESULT
+
 the output was verified sucessfully
