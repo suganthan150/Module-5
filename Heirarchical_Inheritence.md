@@ -63,5 +63,6 @@ pat.getPatientDetails()
 ## Sample Output
 <img width="666" height="337" alt="image" src="https://github.com/user-attachments/assets/46acb58c-c5a7-4090-9cb2-9971c098bebb" />
 
-##output
+##RESULT
+
 the output was verified sucessfully
